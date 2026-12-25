@@ -1,0 +1,10 @@
+{
+  "W1": {"id":"https://openalex.org/W1","title":"Sparse retrieval on small devices","publication_year":2020,"doi":"10.5555/seed.a"},
+  "W2": {"id":"W2","title":"Compact retrieval with sketches","publication_year":2021,"doi":"10.5555/seed.b"},
+  "W3": {"id":"W3","title":"Adaptive sketches","publication_year":2024,"doi":"https://doi.org/10.5555/SHARED","authorships":[{"author":{"display_name":"Li Zhao"}}]},
+  "W4": {"id":"W4","title":"Cached retrieval","publication_year":2025,"doi":"10.5555/other",
+         "authorships":[{"author":{"display_name":"Ren Doe"}}],"cited_by_count":241,
+         "abstract_inverted_index":{"latency.":[2],"Caches":[0],"reduce":[1]},
+         "primary_location":{"source":{"display_name":"Test Journal"}}},
+  "W5": {"id":"W5","title":"Adaptive sketches extended version","publication_year":2024,"doi":"10.5555/shared"}
+}
